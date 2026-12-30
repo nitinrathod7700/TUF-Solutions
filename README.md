@@ -6,19 +6,20 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **3** | 0 | 3 | 0 | `2026-12-30` |
+| **4** | 0 | 4 | 0 | `2026-12-30` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (3)
+### DSA (4)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 0001 | [911. Check if a Number is a Strong Number](./DSA/General/check-if-a-number-is-a-strong-number) | [JAVA](./DSA/General/check-if-a-number-is-a-strong-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
-| 0002 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [JAVA](./DSA/General/check-if-the-number-if-armstrong/solution.java) | ⚪ Unspecified | `General` | `2026-12-29` |
-| 0003 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-29` |
+| 0001 | [745. Check for Perfect Number](./DSA/General/check-for-perfect-number) | [JAVA](./DSA/General/check-for-perfect-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0002 | [911. Check if a Number is a Strong Number](./DSA/General/check-if-a-number-is-a-strong-number) | [JAVA](./DSA/General/check-if-a-number-is-a-strong-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0003 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [JAVA](./DSA/General/check-if-the-number-if-armstrong/solution.java) | ⚪ Unspecified | `General` | `2026-12-29` |
+| 0004 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-29` |
 
 ---
 
