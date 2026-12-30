@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **5** | 0 | 5 | 0 | `2026-12-30` |
+| **6** | 0 | 6 | 0 | `2026-12-30` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (5)
+### DSA (6)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -21,6 +21,7 @@
 | 0003 | [911. Check if a Number is a Strong Number](./DSA/General/check-if-a-number-is-a-strong-number) | [JAVA](./DSA/General/check-if-a-number-is-a-strong-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
 | 0004 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [JAVA](./DSA/General/check-if-the-number-if-armstrong/solution.java) | ⚪ Unspecified | `General` | `2026-12-29` |
 | 0005 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-29` |
+| 0006 | [1018. Replace All Zeros With Ones](./DSA/General/replace-all-zeros-with-ones) | [JAVA](./DSA/General/replace-all-zeros-with-ones/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
 
 ---
 
