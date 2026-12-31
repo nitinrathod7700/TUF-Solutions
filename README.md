@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **9** | 0 | 9 | 0 | `2026-12-31` |
+| **10** | 0 | 10 | 0 | `2026-12-31` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (9)
+### DSA (10)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -22,9 +22,10 @@
 | 0004 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [JAVA](./DSA/General/check-if-the-number-if-armstrong/solution.java) | ⚪ Unspecified | `General` | `2026-12-29` |
 | 0005 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
 | 0006 | [83. Majority Element-I](./DSA/General/majority-element-i) | [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
-| 0007 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-29` |
-| 0008 | [1018. Replace All Zeros With Ones](./DSA/General/replace-all-zeros-with-ones) | [JAVA](./DSA/General/replace-all-zeros-with-ones/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
-| 0009 | [965. Sum of Digits in a Given Number](./DSA/General/sum-of-digits-in-a-given-number) | [JAVA](./DSA/General/sum-of-digits-in-a-given-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0007 | [119. Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
+| 0008 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-29` |
+| 0009 | [1018. Replace All Zeros With Ones](./DSA/General/replace-all-zeros-with-ones) | [JAVA](./DSA/General/replace-all-zeros-with-ones/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0010 | [965. Sum of Digits in a Given Number](./DSA/General/sum-of-digits-in-a-given-number) | [JAVA](./DSA/General/sum-of-digits-in-a-given-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
 
 ---
 
