@@ -1,4 +1,4 @@
-# [83. Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i)
+# [Majority Element-I](https://takeuforward.org/practice/dsa/majority-element-i?source=commit-45)
 
 ![Difficulty: Unspecified](https://img.shields.io/badge/Difficulty-Unspecified-6b7280?style=for-the-badge)
 

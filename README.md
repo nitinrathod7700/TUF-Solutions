@@ -6,7 +6,7 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **11** | 0 | 11 | 0 | `2026-12-31` |
+| **11** | 0 | 11 | 0 | `2027-01-01` |
 
 ---
 
@@ -21,7 +21,7 @@
 | 0003 | [911. Check if a Number is a Strong Number](./DSA/General/check-if-a-number-is-a-strong-number) | [JAVA](./DSA/General/check-if-a-number-is-a-strong-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
 | 0004 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [JAVA](./DSA/General/check-if-the-number-if-armstrong/solution.java) | ⚪ Unspecified | `General` | `2026-12-29` |
 | 0005 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
-| 0006 | [83. Majority Element-I](./DSA/General/majority-element-i) | [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0006 | [Majority Element-I](./DSA/General/majority-element-i) | [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
 | 0007 | [119. Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
 | 0008 | [48. Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2026-12-31` |
 | 0009 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-29` |
