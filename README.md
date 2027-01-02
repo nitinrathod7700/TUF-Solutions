@@ -6,29 +6,30 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **13** | 0 | 13 | 0 | `2027-01-02` |
+| **14** | 0 | 14 | 0 | `2027-01-02` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (13)
+### DSA (14)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
 | 0001 | [745. Check for Perfect Number](./DSA/General/check-for-perfect-number) | [JAVA](./DSA/General/check-for-perfect-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
-| 0002 | [904. Check if a Number is a Harshad (Niven) Number](./DSA/General/check-if-a-number-is-a-harshad-niven-number) | [JAVA](./DSA/General/check-if-a-number-is-a-harshad-niven-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
-| 0003 | [911. Check if a Number is a Strong Number](./DSA/General/check-if-a-number-is-a-strong-number) | [JAVA](./DSA/General/check-if-a-number-is-a-strong-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
-| 0004 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [JAVA](./DSA/General/check-if-the-number-if-armstrong/solution.java) | ⚪ Unspecified | `General` | `2026-12-29` |
-| 0005 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
-| 0006 | [Majority Element-I](./DSA/General/majority-element-i) | [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
-| 0007 | [119. Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
-| 0008 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
-| 0009 | [Next Permutation](./DSA/Recursion/next-permutation) | [JAVA](./DSA/Recursion/next-permutation/solution.java) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
-| 0010 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-29` |
-| 0011 | [1018. Replace All Zeros With Ones](./DSA/General/replace-all-zeros-with-ones) | [JAVA](./DSA/General/replace-all-zeros-with-ones/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
-| 0012 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
-| 0013 | [965. Sum of Digits in a Given Number](./DSA/General/sum-of-digits-in-a-given-number) | [JAVA](./DSA/General/sum-of-digits-in-a-given-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0002 | [889. Check if a Large Number is Divisible by 9](./DSA/General/check-if-a-large-number-is-divisible-by-9) | [JAVA](./DSA/General/check-if-a-large-number-is-divisible-by-9/solution.java) | ⚪ Unspecified | `General` | `2027-01-02` |
+| 0003 | [904. Check if a Number is a Harshad (Niven) Number](./DSA/General/check-if-a-number-is-a-harshad-niven-number) | [JAVA](./DSA/General/check-if-a-number-is-a-harshad-niven-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0004 | [911. Check if a Number is a Strong Number](./DSA/General/check-if-a-number-is-a-strong-number) | [JAVA](./DSA/General/check-if-a-number-is-a-strong-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0005 | [937. Check if the Number is Armstrong](./DSA/General/check-if-the-number-if-armstrong) | [JAVA](./DSA/General/check-if-the-number-if-armstrong/solution.java) | ⚪ Unspecified | `General` | `2026-12-29` |
+| 0006 | [12. Kadane's Algorithm](./DSA/General/kadane's-algorithm) | [JAVA](./DSA/General/kadane's-algorithm/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
+| 0007 | [Majority Element-I](./DSA/General/majority-element-i) | [JAVA](./DSA/General/majority-element-i/solution.java) | ⚪ Unspecified | `General` | `2027-01-01` |
+| 0008 | [119. Majority Element-II](./DSA/General/majority-element-ii) | [JAVA](./DSA/General/majority-element-ii/solution.java) | ⚪ Unspecified | `General` | `2026-12-31` |
+| 0009 | [Maximum Product Subarray in an Array](./DSA/Arrays/maximum-product-subarray-in-an-array) | [JAVA](./DSA/Arrays/maximum-product-subarray-in-an-array/solution.java) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0010 | [Next Permutation](./DSA/Recursion/next-permutation) | [JAVA](./DSA/Recursion/next-permutation/solution.java) | ⚪ Unspecified | `Recursion` | `2027-01-02` |
+| 0011 | [211. Palindrome Number](./DSA/Strings/palindrome-number) | [JAVA](./DSA/Strings/palindrome-number/solution.java) | ⚪ Unspecified | `Strings` | `2026-12-29` |
+| 0012 | [1018. Replace All Zeros With Ones](./DSA/General/replace-all-zeros-with-ones) | [JAVA](./DSA/General/replace-all-zeros-with-ones/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
+| 0013 | [36. Sort an array of 0's 1's and 2's](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's) | [JAVA](./DSA/Arrays/sort-an-array-of-0's-1's-and-2's/solution.java) | ⚪ Unspecified | `Arrays` | `2027-01-01` |
+| 0014 | [965. Sum of Digits in a Given Number](./DSA/General/sum-of-digits-in-a-given-number) | [JAVA](./DSA/General/sum-of-digits-in-a-given-number/solution.java) | ⚪ Unspecified | `General` | `2026-12-30` |
 
 ---
 
